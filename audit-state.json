@@ -1,147 +1,147 @@
 {
   "vscodium": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:12.145Z",
+    "last_check": "2026-12-21T08:15:09.297Z",
     "status": "healthy"
   },
   "dbeaver": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:14.263Z",
+    "last_check": "2026-12-21T08:15:16.634Z",
     "status": "healthy"
   },
   "bruno": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:14.728Z",
+    "last_check": "2026-12-21T08:15:18.169Z",
     "status": "healthy"
   },
   "inkscape": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:16.884Z",
+    "last_check": "2026-12-21T08:15:23.452Z",
     "status": "healthy"
   },
   "gimp": {
-    "consecutive_fails": 141,
-    "last_check": "2026-12-20T07:28:17.035Z",
+    "consecutive_fails": 142,
+    "last_check": "2026-12-21T08:15:23.637Z",
     "status": "degraded"
   },
   "podman": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:21.106Z",
+    "last_check": "2026-12-21T08:15:47.019Z",
     "status": "healthy"
   },
   "pocketbase": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:22.206Z",
+    "last_check": "2026-12-21T08:15:49.738Z",
     "status": "healthy"
   },
   "ollama": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:24.122Z",
+    "last_check": "2026-12-21T08:16:02.194Z",
     "status": "healthy"
   },
   "lm-studio": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:24.315Z",
+    "last_check": "2026-12-21T08:16:02.391Z",
     "status": "healthy"
   },
   "logseq": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:11.097Z",
+    "last_check": "2026-12-21T08:15:05.963Z",
     "status": "healthy"
   },
   "zed": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:11.599Z",
+    "last_check": "2026-12-21T08:15:08.097Z",
     "status": "healthy"
   },
   "lazygit": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:12.731Z",
+    "last_check": "2026-12-21T08:15:10.430Z",
     "status": "healthy"
   },
   "hoppscotch": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:13.248Z",
+    "last_check": "2026-12-21T08:15:12.418Z",
     "status": "healthy"
   },
   "ghostty": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:13.765Z",
+    "last_check": "2026-12-21T08:15:14.711Z",
     "status": "healthy"
   },
   "penpot": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:15.592Z",
+    "last_check": "2026-12-21T08:15:20.188Z",
     "status": "healthy"
   },
   "obs-studio": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:16.378Z",
+    "last_check": "2026-12-21T08:15:23.012Z",
     "status": "healthy"
   },
   "blender": {
-    "consecutive_fails": 38,
-    "last_check": "2026-12-20T07:28:17.504Z",
+    "consecutive_fails": 39,
+    "last_check": "2026-12-21T08:15:26.212Z",
     "status": "degraded"
   },
   "valkey": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:18.130Z",
+    "last_check": "2026-12-21T08:15:30.220Z",
     "status": "healthy"
   },
   "surrealdb": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:18.903Z",
+    "last_check": "2026-12-21T08:15:34.815Z",
     "status": "healthy"
   },
   "supabase": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:19.344Z",
+    "last_check": "2026-12-21T08:15:38.713Z",
     "status": "healthy"
   },
   "meilisearch": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:19.853Z",
+    "last_check": "2026-12-21T08:15:41.875Z",
     "status": "healthy"
   },
   "appwrite": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:20.800Z",
+    "last_check": "2026-12-21T08:15:44.992Z",
     "status": "healthy"
   },
   "opentofu": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:22.678Z",
+    "last_check": "2026-12-21T08:15:52.439Z",
     "status": "healthy"
   },
   "k3s": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:23.120Z",
+    "last_check": "2026-12-21T08:15:55.861Z",
     "status": "healthy"
   },
   "open-webui": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:23.704Z",
+    "last_check": "2026-12-21T08:15:58.807Z",
     "status": "healthy"
   },
   "librechat": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:24.552Z",
+    "last_check": "2026-12-21T08:16:04.548Z",
     "status": "healthy"
   },
   "jan": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:25.134Z",
+    "last_check": "2026-12-21T08:16:07.268Z",
     "status": "healthy"
   },
   "gpt4all": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:25.619Z",
+    "last_check": "2026-12-21T08:16:09.326Z",
     "status": "healthy"
   },
   "anything-llm": {
     "consecutive_fails": 0,
-    "last_check": "2026-12-20T07:28:26.071Z",
+    "last_check": "2026-12-21T08:16:12.033Z",
     "status": "healthy"
   }
 }
